@@ -1,0 +1,100 @@
+{
+  "total": {
+    "characters-without-spaces": 129,
+    "characters": 151,
+    "words": 31,
+    "files": 2,
+    "segments": 9
+  },
+  "unique-remaining": {
+    "characters-without-spaces": 0,
+    "characters": 0,
+    "words": 0,
+    "files": 0,
+    "segments": 0
+  },
+  "unique": {
+    "characters-without-spaces": 81,
+    "characters": 95,
+    "words": 19,
+    "files": 2,
+    "segments": 5
+  },
+  "project": {
+    "root": "/tmp/copies/toledo-test_ar-MA--en-GB_omt/",
+    "source-language": "ar-MA",
+    "target-language": "en-GB",
+    "name": "toledo-test_ar-MA--en-GB_omt"
+  },
+  "files": [
+    {
+      "total": {
+        "characters-without-spaces": 46,
+        "characters": 54,
+        "words": 10,
+        "files": 0,
+        "segments": 2
+      },
+      "filename": "file_with_formatting.docx",
+      "unique-remaining": {
+        "characters-without-spaces": 0,
+        "characters": 0,
+        "words": 0,
+        "files": 0,
+        "segments": 0
+      },
+      "unique": {
+        "characters-without-spaces": 46,
+        "characters": 54,
+        "words": 10,
+        "files": 0,
+        "segments": 2
+      },
+      "remaining": {
+        "characters-without-spaces": 0,
+        "characters": 0,
+        "words": 0,
+        "files": 0,
+        "segments": 0
+      }
+    },
+    {
+      "total": {
+        "characters-without-spaces": 83,
+        "characters": 97,
+        "words": 21,
+        "files": 0,
+        "segments": 7
+      },
+      "filename": "foo.xml",
+      "unique-remaining": {
+        "characters-without-spaces": 0,
+        "characters": 0,
+        "words": 0,
+        "files": 0,
+        "segments": 0
+      },
+      "unique": {
+        "characters-without-spaces": 35,
+        "characters": 41,
+        "words": 9,
+        "files": 0,
+        "segments": 3
+      },
+      "remaining": {
+        "characters-without-spaces": 0,
+        "characters": 0,
+        "words": 0,
+        "files": 0,
+        "segments": 0
+      }
+    }
+  ],
+  "remaining": {
+    "characters-without-spaces": 0,
+    "characters": 0,
+    "words": 0,
+    "files": 0,
+    "segments": 0
+  }
+}

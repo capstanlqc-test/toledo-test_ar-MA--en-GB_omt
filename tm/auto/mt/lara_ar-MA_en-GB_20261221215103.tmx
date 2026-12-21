@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tmx version="1.4">
+  <header adminlang="en-us" creationtool="toledo" creationtoolversion="1.0" segtype="sentence" srclang="ar-MA" o_tmf="OmegaT">
+    <prop type="quality_estimation">lara</prop>
+  </header>
+  <body>
+    <tu>
+      <tuv xml:lang="ar-MA">
+        <seg>هذه كلمة بخط &lt;g1&gt;عريض&lt;/g1&gt;.</seg>
+      </tuv>
+      <tuv xml:lang="en-GB">
+        <seg>This is a word in &lt;g1&gt;bold&lt;/g1&gt;.</seg>
+      </tuv>
+      <note>0.847</note>
+    </tu>
+    <tu>
+      <tuv xml:lang="ar-MA">
+        <seg>هذه أفضل جملة لدي حتى الآن.</seg>
+      </tuv>
+      <tuv xml:lang="en-GB">
+        <seg>This is my best sentence so far.</seg>
+      </tuv>
+      <note>0.865</note>
+    </tu>
+    <tu>
+      <tuv xml:lang="ar-MA">
+        <seg>هذه جملة مكررة.</seg>
+      </tuv>
+      <tuv xml:lang="en-GB">
+        <seg>This is a repeated sentence.</seg>
+      </tuv>
+      <note>0.859</note>
+    </tu>
+    <tu>
+      <tuv xml:lang="ar-MA">
+        <seg>ما يلي موجه لفتاة:</seg>
+      </tuv>
+      <tuv xml:lang="en-GB">
+        <seg>The following is addressed to a girl:</seg>
+      </tuv>
+      <note>0.785</note>
+    </tu>
+    <tu>
+      <tuv xml:lang="ar-MA">
+        <seg>كم عمرك؟</seg>
+      </tuv>
+      <tuv xml:lang="en-GB">
+        <seg>How old are you?</seg>
+      </tuv>
+      <note>0.826</note>
+    </tu>
+  </body>
+</tmx>

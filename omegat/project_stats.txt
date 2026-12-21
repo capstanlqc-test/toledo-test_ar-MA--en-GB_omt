@@ -1,0 +1,15 @@
+12/21/26, 9:50 PM
+Project Statistics
+
+                 	Segments	Words	Characters (w/o spaces)	Characters (w/ spaces)	#Files	
+Total:           	       9	   31	                    129	                   151	     2	
+Remaining:       	       0	    0	                      0	                     0	     0	
+Unique:          	       5	   19	                     81	                    95	     2	
+Unique Remaining:	       0	    0	                      0	                     0	     0	
+
+
+Individual File Statistics:
+
+File Name                	Total Segments	Remaining Segments	Unique Segments	Unique Remaining Segments	Total Words	Remaining Words	Unique Words	Unique Remaining Words	Total Characters (w/o spaces)	Remaining Characters (w/o spaces)	Unique Characters (w/o spaces)	Unique Remaining Characters (w/o spaces)	Total Characters (w/ spaces)	Remaining Characters (w/ spaces)	Unique Characters (w/ spaces)	Unique Remaining Characters (w/ spaces)	
+file_with_formatting.docx	             2	                 0	              2	                        0	         10	              0	          10	                     0	                           46	                                0	                            46	                                       0	                          54	                               0	                           54	                                      0	
+foo.xml                  	             7	                 0	              3	                        0	         21	              0	           9	                     0	                           83	                                0	                            35	                                       0	                          97	                               0	                           41	                                      0	

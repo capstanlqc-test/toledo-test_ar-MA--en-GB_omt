@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<file xmlns:its="http://www.w3.org/2005/11/its" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:qh5="http://www.imsglobal.org/xsd/imsqtiv2p2_html5_v1p0" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <items>
+        <label key="uuid101">
+            <text>This is a repeated sentence.</text>
+        </label>
+        <label key="uuid102">
+            <text>The following is addressed to a girl:</text>
+        </label>
+        <label key="uuid103">
+            <text>How old are you?</text>
+        </label>
+
+        <label key="uuid201">
+            <text>This is a repeated sentence.</text>
+        </label>
+        <label key="uuid202">
+            <text>The following is addressed to a girl:</text>
+        </label>
+        <label key="uuid203">
+            <text>How old are you?</text>
+        </label>
+
+        <label key="uuid301">
+            <text>This is a repeated sentence.</text>
+        </label>
+    </items>
+</file>
